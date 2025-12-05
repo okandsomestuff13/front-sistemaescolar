@@ -12,12 +12,12 @@ const httpOptions = {
 };
 
 //Estas son variables para las cookies
-const session_cookie_name = 'app-movil-escolar-token';
-const user_email_cookie_name = 'app-movil-escolar-email';
-const user_id_cookie_name = 'app-movil-escolar-user_id';
-const user_complete_name_cookie_name = 'app-movil-escolar-user_complete_name';
-const group_name_cookie_name = 'app-movil-escolar-group_name';
-const codigo_cookie_name = 'app-movil-escolar-codigo';
+const session_cookie_name = 'dev-sistema-escolar-token';
+const user_email_cookie_name = 'dev-sistema-escolar-email';
+const user_id_cookie_name = 'dev-sistema-escolar-user_id';
+const user_complete_name_cookie_name = 'dev-sistema-escolar-user_complete_name';
+const group_name_cookie_name = 'dev-sistema-escolar-group_name';
+const codigo_cookie_name = 'dev-sistema-escolar-codigo';
 
 @Injectable({
   providedIn: 'root'
