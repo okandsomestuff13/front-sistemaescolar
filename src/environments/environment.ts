@@ -4,5 +4,5 @@
 
 export const environment = {
   production: true,
-  apiBaseUrl: 'https://okandsomestuff.pythonanywhere.com'
+  url_api: 'https://okandsomestuff.pythonanywhere.com'
 };
