@@ -17,10 +17,6 @@ temp/
 # Angular cache (evita archivos gigantes)
 .angular/
 
-# Environment files (por seguridad)
-src/environments/environment.prod.ts
-src/environments/environment.ts
-
 # IDEs / Editors
 .vscode/
 .idea/
